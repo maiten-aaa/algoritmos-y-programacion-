@@ -1,0 +1,13 @@
+#Escribir un programa que almacene en distintas variables, dos valores enteros, dos reales, dos string
+# y muestre el tipo de dato con la instrucción type() de todas las variables
+
+cadena= "cafe"
+print("la variable 1 es" ,(cadena) , "del tipo" ,type(cadena))
+
+
+entero= 20
+print("El numero entero es" ,(entero), "del tipo" ,type(entero),)
+
+
+real_flotante= 3.1424325235
+print("El numero entero es" ,(real_flotante), "del tipo" ,type(real_flotante),)
